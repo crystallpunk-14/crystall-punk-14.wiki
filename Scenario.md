@@ -5,7 +5,7 @@ A scenario consists of:
 - Protagonists. 
 	- Expedition Goal. The primary objective (or objectives) for the entire ship's crew, displayed and tracked in the character's menu. Fulfilling the expedition goal is the primary task of the shift, and it determines the “success” of the round.
 	- Personal Motivations. Some expedition members may have their own unique goals related to the scenario and the player's role. These may be positive or neutral.
-- Antagonists. Various forces whose purpose is to thwart the fulfillment of the expedition's goal.
+- [Antagonists](https://github.com/crystallpunk-14/crystall-punk-14/wiki/Antagonist-design). Various forces whose purpose is to thwart the fulfillment of the expedition's goal.
 	- Primary objective. To prevent the fulfillment of the expedition's goal. This can be an indirect antagonist goal, such as how to destroy an elemental ship.
 	- Side Objectives. Different antagonists may have their own side goals.
 - Random Events. A list of random events that may occur during the course of a runud are determined by a particular scenario.

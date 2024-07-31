@@ -2,7 +2,7 @@
 [Home](https://github.com/crystallpunk-14/crystall-punk-14/wiki)
 
 ## Art design | Артдизайн
-- [Artstyle](https://github.com/crystallpunk-14/crystall-punk-14/wiki/Art-Style-documentation)
+- [Artstyle](https://github.com/crystallpunk-14/crystall-punk-14/wiki/Artstyle-%5BENG%5D) | [Визуальный стиль](https://github.com/crystallpunk-14/crystall-punk-14/wiki/Artstyle-%5BRU%5D)
 
 ## Gamedesign | Геймдизайн
 - [Core Pillars](https://github.com/crystallpunk-14/crystall-punk-14/wiki/Core-Pillars-%5BEN%5D) | [Кор дизайн](https://github.com/crystallpunk-14/crystall-punk-14/wiki/Core-Pillars-%5BRU%5D)

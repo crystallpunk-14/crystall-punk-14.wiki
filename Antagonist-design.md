@@ -69,7 +69,7 @@ These serve as a guide to how much impact an antag should have on a particular r
 
 Can wreak havoc on an entire round very quickly using their powerful tools/abilities. These antags tend to become the main focus of the round if not engaged early on. Tend to work predominantly alone. Most main antag targets are exceptional, leading to conflict between other main antags if present.
 
-## Minor.
+## Minor
 
 Such antags do not require (and are mechanically limited to) major sabotage or multiple assassinations. Usually operate within short-term self-serving personal goals, utilizing their limited tools/abilities. May join major antagonists if their goals are aligned.
 

@@ -5,6 +5,14 @@
 
 
 ## Gamedesign
-
+- [Core Pillars](https://github.com/crystallpunk-14/crystall-punk-14/wiki/Core-Pillars)
+- Customization
+  - Species
+  - Traits
+- Round structure
+  - [Scenario](https://github.com/crystallpunk-14/crystall-punk-14/wiki/Scenario)
+    - Protagonists
+    - [Antagonists](https://github.com/crystallpunk-14/crystall-punk-14/wiki/Antagonist-design)
+    - Events
 
 ## Lore

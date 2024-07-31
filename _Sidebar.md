@@ -7,7 +7,7 @@
 ## Gamedesign
 - [Core Pillars](https://github.com/crystallpunk-14/crystall-punk-14/wiki/Core-Pillars-%5BEN%5D) | [Кор дизайн](https://github.com/crystallpunk-14/crystall-punk-14/wiki/Core-Pillars-%5BRU%5D)
 - Round structure
-  - [Scenario](https://github.com/crystallpunk-14/crystall-punk-14/wiki/Scenario)
+  - [Scenario](https://github.com/crystallpunk-14/crystall-punk-14/wiki/Scenario-%5BENG%5D) | [Сценарий](https://github.com/crystallpunk-14/crystall-punk-14/wiki/Scenario-%5BRU%5D) 
     - Protagonists
     - [Antagonists](https://github.com/crystallpunk-14/crystall-punk-14/wiki/Antagonist-design)
     - Events

@@ -6,6 +6,11 @@
 
 ## Gamedesign
 - [Core Pillars](https://github.com/crystallpunk-14/crystall-punk-14/wiki/Core-Pillars)
+- Round structure
+  - [Scenario](https://github.com/crystallpunk-14/crystall-punk-14/wiki/Scenario)
+    - Protagonists
+    - [Antagonists](https://github.com/crystallpunk-14/crystall-punk-14/wiki/Antagonist-design)
+    - Events
 - Customization
   - [Species](https://github.com/crystallpunk-14/crystall-punk-14/wiki/Species-design)
     - [Human](https://github.com/crystallpunk-14/crystall-punk-14/wiki/Human)
@@ -14,10 +19,5 @@
     - Elf
     - Dwarf
   - Traits
-- Round structure
-  - [Scenario](https://github.com/crystallpunk-14/crystall-punk-14/wiki/Scenario)
-    - Protagonists
-    - [Antagonists](https://github.com/crystallpunk-14/crystall-punk-14/wiki/Antagonist-design)
-    - Events
 
 ## Lore

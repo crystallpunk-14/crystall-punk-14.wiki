@@ -1,5 +1,3 @@
-# Scenario
-
 Depending on the selected map, different scenarios can be run on it.
 
 **Scenario is a set of elements selected before the round that form the main storyline of the entire round.**

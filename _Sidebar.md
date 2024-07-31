@@ -5,7 +5,7 @@
 - [Artstyle](https://github.com/crystallpunk-14/crystall-punk-14/wiki/Art-Style-documentation)
 
 ## Gamedesign
-- [Core Pillars](https://github.com/crystallpunk-14/crystall-punk-14/wiki/Core-Pillars)
+- [Core Pillars](https://github.com/crystallpunk-14/crystall-punk-14/wiki/%5BEN%5D-Core-Pillars) | Кор дизайн
 - Round structure
   - [Scenario](https://github.com/crystallpunk-14/crystall-punk-14/wiki/Scenario)
     - Protagonists

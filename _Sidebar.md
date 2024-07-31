@@ -8,6 +8,11 @@
 - [Core Pillars](https://github.com/crystallpunk-14/crystall-punk-14/wiki/Core-Pillars)
 - Customization
   - [Species](https://github.com/crystallpunk-14/crystall-punk-14/wiki/Species-design)
+    - [Human](https://github.com/crystallpunk-14/crystall-punk-14/wiki/Human)
+    - Tiefling
+    - Goblin
+    - Elf
+    - Dwarf
   - Traits
 - Round structure
   - [Scenario](https://github.com/crystallpunk-14/crystall-punk-14/wiki/Scenario)

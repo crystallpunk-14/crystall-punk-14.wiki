@@ -6,7 +6,7 @@ These are not rigid principles, but if your mechanics do not conform to the prin
 
 ## 1. Relevance to the setting
 
-The chosen setting of the game is a parallel world, very close to the world of Eberron, from Dungeon and Dragons. Accordingly, all the mechanics should look logical in this setting. The key word is “parallel” world. This means that we don't have to adhere to the lore of this universe, and we may well rewrite some aspects of it to suit our needs. But, for the most part, we try to stick to this setting as a solid and well-developed foundation.
+[]
 
 ## 2. Complexity
 

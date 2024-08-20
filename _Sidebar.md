@@ -9,7 +9,7 @@
 - Round structure | Структура раунда
   - [Scenario](https://github.com/crystallpunk-14/crystall-punk-14/wiki/Scenario-%5BENG%5D) | [Сценарий](https://github.com/crystallpunk-14/crystall-punk-14/wiki/Scenario-%5BRU%5D) 
     - Protagonists | Протагонисты
-    - [Antagonists](https://github.com/crystallpunk-14/crystall-punk-14/wiki/Antagonist-design) | Антагонисты
+    - [Antagonists](https://github.com/crystallpunk-14/crystall-punk-14/wiki/Antagonists-%5BENG%5D) | [Антагонисты](https://github.com/crystallpunk-14/crystall-punk-14/wiki/Antagonists-%5BRU%5D)
     - Events | События
 - Customization | Кастомизация
   - [Species](https://github.com/crystallpunk-14/crystall-punk-14/wiki/Species-design) | Расы

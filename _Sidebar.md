@@ -14,12 +14,12 @@
     - [Antagonists](https://github.com/crystallpunk-14/crystall-punk-14/wiki/Antagonists-%5BENG%5D) | [Антагонисты](https://github.com/crystallpunk-14/crystall-punk-14/wiki/Antagonists-%5BRU%5D)
     - Events | События
 - Customization | Кастомизация
+  - Traits | Черты
   - [Species](https://github.com/crystallpunk-14/crystall-punk-14/wiki/Species-design) | Расы
     - [Human](https://github.com/crystallpunk-14/crystall-punk-14/wiki/Human) | Человек
     - Tiefling | Тифлинг
     - Goblin | Гоблин
     - Elf | Эльф
     - Dwarf | Дворф
-  - Traits | Черты
 
 ## Lore | Лор

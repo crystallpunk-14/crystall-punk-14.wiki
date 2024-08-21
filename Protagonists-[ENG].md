@@ -35,5 +35,5 @@ Based on this figure, we can roughly categorize the number of players into three
 | Category | Number of players | Details |
 | ------------- | ------------- | ------------ |
 | Organizers | 5 | The smallest group, consisting of a few key individuals with radically different areas of responsibility. Approved - Guard Commander, Captain of the Expedition, Quartermaster.
-| Guards 10 
+| Guards | 10 
 | Mercenaries | 35 |

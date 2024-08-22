@@ -9,7 +9,7 @@
 - Round structure | Структура раунда
   - [Scenario](https://github.com/crystallpunk-14/crystall-punk-14/wiki/Scenario-%5BEN%5D) | [Сценарий](https://github.com/crystallpunk-14/crystall-punk-14/wiki/Scenario-%5BRU%5D) 
     - [Protagonists](https://github.com/crystallpunk-14/crystall-punk-14/wiki/Protagonists-%5BEN%5D) | [Протагонисты](https://github.com/crystallpunk-14/crystall-punk-14/wiki/Protagonists-%5BRU%5D)
-      - Mercenaries | Наемники
+      - Mercenaries | [Наемники](https://github.com/crystallpunk-14/crystall-punk-14/wiki/Mercenaries-%5BRU%5D)
       - Organizers | Организаторы
     - [Antagonists](https://github.com/crystallpunk-14/crystall-punk-14/wiki/Antagonists-%5BEN%5D) | [Антагонисты](https://github.com/crystallpunk-14/crystall-punk-14/wiki/Antagonists-%5BRU%5D)
     - Events | События

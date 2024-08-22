@@ -9,6 +9,7 @@
     - [Protagonists](https://github.com/crystallpunk-14/crystall-punk-14/wiki/Protagonists-%5BEN%5D) | [Протагонисты](https://github.com/crystallpunk-14/crystall-punk-14/wiki/Protagonists-%5BRU%5D)
       - Mercenaries | [Наемники](https://github.com/crystallpunk-14/crystall-punk-14/wiki/Mercenaries-%5BRU%5D)
       - Organizers | Организаторы
+      - Guards | Стража
     - [Antagonists](https://github.com/crystallpunk-14/crystall-punk-14/wiki/Antagonists-%5BEN%5D) | [Антагонисты](https://github.com/crystallpunk-14/crystall-punk-14/wiki/Antagonists-%5BRU%5D)
     - Events | События
 - Customization | Кастомизация

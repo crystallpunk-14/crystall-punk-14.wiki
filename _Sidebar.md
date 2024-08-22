@@ -1,6 +1,4 @@
 # Navigation | Навигация
-[Home](https://github.com/crystallpunk-14/crystall-punk-14/wiki)
-
 ## Art design | Артдизайн
 - [Artstyle](https://github.com/crystallpunk-14/crystall-punk-14/wiki/Artstyle-%5BEN%5D) | [Визуальный стиль](https://github.com/crystallpunk-14/crystall-punk-14/wiki/Artstyle-%5BRU%5D)
 

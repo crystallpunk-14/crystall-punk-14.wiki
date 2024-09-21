@@ -4,7 +4,7 @@ Every story should have protagonists. Protagonists who have objectives to accomp
 In the case of a multiplayer game with dozens of players, the protagonists are all players at the same time, moving the story forward by the totality of all their actions. The rule of thumb that follows from this is:
 
 ***All key important mechanics/player abilities must be available in all situations***. Key refers to mechanics without which the game will not work. These include:
-- Mechanics of the round's game cycle (arrival on expedition, departure - end of round, late connection, early exit from round)
+- Mechanics of the round's game cycle (arrival in round, end of round, late joining, early exit from round)
 - Mechanics required to fulfill the round's objective (The objective should be doable even by a lone goblin chef playing at 4am. Even though it takes a very long time and has a low chance of success)
 
 ## Game Roles

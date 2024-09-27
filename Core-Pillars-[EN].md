@@ -4,10 +4,6 @@ The almost complete absence of NPCs, and a large number of players in different 
 This details the basic design principles of the project, which all mechanics and decisions made during development must adhere to.
 These are not rigid principles, but if your mechanics do not conform to the principles below, they will be scrutinized before acceptance.
 
-## 1. Relevance to the setting
-
-[]
-
 ## 2. Complexity
 
 SS14 has come a long way from being a simple atmospheric simulator, but it has built an important aspect into the core of the game - **deep simulation gameplay**. The natural complexity of the sandbox, combined with the unpredictability of human players, creates a truly chaotic environment where anything can happen. It is important to provide players with the right mechanics while encouraging unique situations to arise.

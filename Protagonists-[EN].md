@@ -24,6 +24,7 @@ The game roles are divided into 3 categories.
 - **Mercenaries**.  The main labor force of the round, motivated by making money.
 - **Organizers**. The most important figures in the round, having high authority and access. The main goal of organizers is to fulfill the goal of the round. But this goal can be achieved through social interaction and proper management of the mercenary workforce (and paying them money). 
 - **Guards**. Essentially a subspecies of mercenaries whose primary purpose is to ensure the safety of the expedition members, the organizers, and their property.
+- **Priests**. A separate cluster of roles that, depending on the chosen deity, can interchange the activities of the various mercenary roles. Unlike mercenaries, the main goal is not to make money, but to theologically capture the majority of players in the round.
 
 > [!WARNING]
 > These numbers are subject to change, and have not currently passed balance checks
@@ -35,4 +36,5 @@ Based on this figure, we can roughly categorize the number of players into three
 | ------------- | ------------- | ------------ |
 | Organizers | 5 | The smallest group, consisting of a few key individuals with radically different areas of responsibility. Approved - Guard Commander, Captain of the Expedition, Quartermaster.
 | Guards | 10 
-| Mercenaries | 35 |
+| Mercenaries | 26 |
+| Priests | 3 + 3 + 3 | Divided into unrelated opposing threes |

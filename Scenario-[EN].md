@@ -1,3 +1,6 @@
+> [!WARNING]
+> This page is out of date: We are not tying into the expedition format as the main scenario of the round. The article is awaiting a rewrite.
+
 Depending on the selected map, different scenarios can be run on it.
 
 **Scenario is a set of elements selected before the round that form the main storyline of the entire round.**
